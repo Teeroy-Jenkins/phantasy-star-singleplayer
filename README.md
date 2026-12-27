@@ -12,6 +12,7 @@ The **PSSP Patcher** makes it from your own copy of the game. There is no game t
 ## What you need
 
 - Windows 10 or 11, 64-bit.
+- About 6.5 GB of free space for the first install with everything, up to 4.5 GB of it on the Windows drive.
 - Your own disc image of **PSO Episode I & II for Xbox**. The 2002 version and the USA version work.
 - [xemu](https://xemu.app), or an Xbox that runs homebrew.
 
@@ -26,6 +27,9 @@ Optional, and found automatically when they are in the same folder as the disc i
 1. Download `PSSP-Patcher-1.0.0.zip` and unpack all of it.
 2. Start `PSSP Patcher.exe`. Windows may warn you, because the program isn't signed: choose "More info", then "Run anyway".
 3. Choose your disc image and a folder, then "Install PSSP".
+
+The first install with Survivors of Ragol takes about 15 minutes on a fast PC and an hour or more on a slow one,
+because its art is made on your PC. You can stop and go on later.
 
 Your files are only read, never changed. The patcher does not go online.
 
