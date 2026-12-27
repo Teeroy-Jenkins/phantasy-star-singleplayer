@@ -1,0 +1,70 @@
+# Phantasy Star Singleplayer
+
+PSSP turns Phantasy Star Online Episode I & II for the original Xbox into a game you can play alone and offline.
+Everything can be earned by your own character: no trading, no second player, no server.
+
+The **PSSP Patcher** makes it from your own copy of the game. There is no game to download here.
+
+**[Download the patcher](https://github.com/Teeroy-Jenkins/phantasy-star-singleplayer/releases/latest)**
+
+![The patcher with a PSO disc and both extras added](pictures/install.png)
+
+## What you need
+
+- Windows 10 or 11, 64-bit.
+- Your own disc image of **PSO Episode I & II for Xbox**. The 2002 version and the USA version work.
+- [xemu](https://xemu.app), or an Xbox that runs homebrew.
+
+Optional, and found automatically when they are in the same folder as the disc image:
+
+- **Ephinea**, the free PC version of PSO. Adds 78 items and their effects, Dr. Montague and Survivors of Ragol.
+- **Phantasy Star I to IV**, the English versions for Master System and Genesis. Adds Tales of Algol, a quest that lets
+  you play all four games.
+
+## How to install
+
+1. Download `PSSP-Patcher-1.0.0.zip` and unpack all of it.
+2. Start `PSSP Patcher.exe`. Windows may warn you, because the program isn't signed: choose "More info", then "Run anyway".
+3. Choose your disc image and a folder, then "Install PSSP".
+
+Your files are only read, never changed. The patcher does not go online.
+
+## What PSSP changes
+
+Always in it:
+
+- You keep your weapon when you die, and grinders, materials and slot items stack to 99.
+- An HP bar for enemies, and rare items on the radar.
+- A Hardcore account: one life.
+- The difficulties also open at level 20, 40 and 80.
+- Holiday items all year.
+
+On by default, and each can be turned off:
+
+![The Advanced tab with its seven switches](pictures/advanced.png)
+
+**Co-op version:** everything above, plus online play with friends. It is experimental and only works in xemu.
+
+## Problems
+
+Choose "Save the log" in the patcher and add that file to a new
+[issue](https://github.com/Teeroy-Jenkins/phantasy-star-singleplayer/issues). `Guide.txt` in the download has more help,
+also about saves. Back up your saves before you switch versions.
+
+## Free, and not for sale
+
+PSSP is free and must stay free: the licence of the emulator in it doesn't allow selling it.
+
+Tales of Algol uses the emulator NeoGensPlusGX, with three small changes. Its source code is
+`NeoGensPlusGX-source.zip`, next to the patcher. Please keep the two together if you share the patcher elsewhere.
+
+## Thanks to
+
+- **[newserv](https://github.com/fuzziqersoftware/newserv)** by Martin Michelsen (fuzziqersoftware): file formats, tables and quest files.
+- **[Ephinea](https://ephinea.pioneer2.net)**: Blue Burst's items in English, and the Sweep-up Operation quests by Ender.
+- **[pso-decomp](https://github.com/zeroz41/pso-decomp)** by zeroz41: a map of the game's code.
+- **Aleron Ives, Fuzziqer and Ralf**: the Bugfix, Deadzone, Gibarta, Rain, Shop, Ice, Common Bank, Decoction, Enemy HP Bar
+  and Rare Alert patches.
+- **XPort and Madmab** for NeoGensPlusGX, and **Charles MacDonald and Eke-Eke** for Genesis Plus GX.
+
+Phantasy Star Online is a property of SEGA. SEGA is not affiliated with this project.
