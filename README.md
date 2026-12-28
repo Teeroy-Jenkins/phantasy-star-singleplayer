@@ -19,12 +19,13 @@ The **PSSP Patcher** makes it from your own copy of the game. There is no game t
 Optional, and found automatically when they are in the same folder as the disc image:
 
 - **Ephinea**, the free PC version of PSO. Adds 78 items and their effects, Dr. Montague and Survivors of Ragol.
-- **Phantasy Star I to IV**, the English versions for Master System and Genesis. Adds Tales of Algol, a quest that lets
-  you play all four games.
+- **Phantasy Star I to IV** for Master System and Genesis. Adds Tales of Algol, a quest that lets you play all four games.
+  All four are needed, in exactly these versions: Phantasy Star (World) (En) (Sega Ages), II (USA, Europe) (Rev A),
+  III (USA, Europe, Korea) (En) and IV (USA).
 
 ## How to install
 
-1. Download `PSSP-Patcher-1.0.1.zip` and unpack all of it.
+1. Download `PSSP-Patcher-1.0.2.zip` and unpack all of it.
 2. Start `PSSP Patcher.exe`. Windows may warn you, because the program isn't signed: choose "More info", then "Run anyway".
 3. Choose your disc image and a folder, then "Install PSSP".
 
