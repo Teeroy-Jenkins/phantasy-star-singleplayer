@@ -62,13 +62,35 @@ PSSP is free and must stay free: the licence of the emulator in it doesn't allow
 Tales of Algol uses the emulator NeoGensPlusGX, with three small changes. Its source code is
 `NeoGensPlusGX-source.zip`, next to the patcher. Please keep the two together if you share the patcher elsewhere.
 
-## Thanks to
+## Credits
 
-- **[newserv](https://github.com/fuzziqersoftware/newserv)** by Martin Michelsen (fuzziqersoftware): file formats, tables and quest files.
-- **[Ephinea](https://ephinea.pioneer2.net)**: Blue Burst's items in English, and the Sweep-up Operation quests by Ender.
-- **[pso-decomp](https://github.com/zeroz41/pso-decomp)** by zeroz41: a map of the game's code.
+PSSP and Ragol Survivors are made by [Teeroy-Jenkins](https://github.com/Teeroy-Jenkins). They stand on other people's work:
+
+**The game**
+
+- **SEGA and Sonic Team** made Phantasy Star Online.
+- **[newserv](https://github.com/fuzziqersoftware/newserv)** by Martin Michelsen (fuzziqersoftware): file formats, item
+  tables, most of the added quest files, and the Xbox versions of the enemy HP bar and rare item radar.
+- **[Ephinea](https://ephinea.pioneer2.net)**: Blue Burst's items in English. **Ender** made the Sweep-up Operation quests.
 - **Aleron Ives, Fuzziqer and Ralf**: the Bugfix, Deadzone, Gibarta, Rain, Shop, Ice, Common Bank, Decoction, Enemy HP Bar
-  and Rare Alert patches.
+  and Rare Alert patches. The extra palettes are an idea from Ralf's Palette patch.
+- **[pso-decomp](https://github.com/zeroz41/pso-decomp)** by zeroz41: a map of the game's code.
+- **The Xbox offline patch** that PSSP's offline accounts are built on. Its maker isn't known yet. If it was you, please open an
+  [issue](https://github.com/Teeroy-Jenkins/phantasy-star-singleplayer/issues), so your name can go here.
+
+**Tales of Algol**
+
 - **XPort and Madmab** for NeoGensPlusGX, and **Charles MacDonald and Eke-Eke** for Genesis Plus GX.
+
+**Survivors of Ragol**
+
+- **[nxdk](https://github.com/XboxDev/nxdk)** by XboxDev and its contributors: the kit it is built with.
+- **[SDL](https://www.libsdl.org)** by Sam Lantinga and its contributors: reads the controllers.
+
+**Playing and installing**
+
+- **[xemu](https://xemu.app)**, the Xbox emulator PSSP is tested with.
+- **[ntfy](https://ntfy.sh)** by Philipp C. Heckel: the free service the co-op version uses to find rooms.
+- **[Node.js](https://nodejs.org)** runs inside the patcher.
 
 Phantasy Star Online is a property of SEGA. SEGA is not affiliated with this project.
