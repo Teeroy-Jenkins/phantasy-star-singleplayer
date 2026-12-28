@@ -24,7 +24,7 @@ Optional, and found automatically when they are in the same folder as the disc i
 
 ## How to install
 
-1. Download `PSSP-Patcher-1.0.0.zip` and unpack all of it.
+1. Download `PSSP-Patcher-1.0.1.zip` and unpack all of it.
 2. Start `PSSP Patcher.exe`. Windows may warn you, because the program isn't signed: choose "More info", then "Run anyway".
 3. Choose your disc image and a folder, then "Install PSSP".
 
