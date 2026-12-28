@@ -50,6 +50,10 @@ On by default, and each can be turned off:
 
 **Co-op version:** everything above, plus online play with friends. It is experimental and only works in xemu.
 
+**Rare drops:** `Rare drops.html` in the download shows where every rare item drops, by section ID and difficulty.
+It is also on the [release page](https://github.com/Teeroy-Jenkins/phantasy-star-singleplayer/releases/latest) as
+`PSSP-Rare-Drops.html`. Download it and open it in your browser.
+
 ## Problems
 
 Choose "Save the log" in the patcher and add that file to a new
@@ -61,7 +65,7 @@ also about saves. Back up your saves before you switch versions.
 PSSP is free and must stay free: the licence of the emulator in it doesn't allow selling it.
 
 Tales of Algol uses the emulator NeoGensPlusGX, with three small changes. Its source code is
-`NeoGensPlusGX-source.zip`, next to the patcher. Please keep the two together if you share the patcher elsewhere.
+`Source-NeoGensPlusGX.zip`, next to the patcher. Please keep the two together if you share the patcher elsewhere.
 
 ## Credits
 
