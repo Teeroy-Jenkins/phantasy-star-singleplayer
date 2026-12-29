@@ -187,8 +187,8 @@ Download it and open it in your browser. The patcher also saves a list of the ad
 ## Reporting Bugs or Issues with the patcher
 
 Choose "Save the log" in the patcher and add that file to a new
-[issue](https://github.com/Teeroy-Jenkins/phantasy-star-singleplayer/issues). `Guide.txt` in the download has more info.
-Back up your saves before you switching versions of PSSP.
+[issue](https://github.com/Teeroy-Jenkins/phantasy-star-singleplayer/issues). `Help.txt` in the download explains how to report a bug, and has basic troubleshooting.
+Back up your saves before switching versions of PSSP.
 
 ## Free, and not for sale
 
