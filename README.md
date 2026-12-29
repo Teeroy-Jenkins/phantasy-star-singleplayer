@@ -9,7 +9,7 @@ There is also the option to include a bunch of content from Episode 4 including 
 
 >AI DISCLAIMER: This patcher and the mod itself were made with help from AI tools. 
 
-Click here to download the patcher -> **[Download the patcher](https://github.com/Teeroy-Jenkins/phantasy-star-singleplayer/releases/latest)**
+**[Download the patcher](https://github.com/Teeroy-Jenkins/phantasy-star-singleplayer/releases/latest)**
 
 ![The patcher with a PSO disc and both extras added](pictures/install.png)
 
