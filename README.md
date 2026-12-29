@@ -27,8 +27,8 @@ Optional for additional content (and found automatically when they are in the sa
 
 - **Ephinea**, the free PC version of PSO. Just the installer is okay too.
 - **Phantasy Star I to IV** for Master System and Genesis. (Adds a quest that lets you play all four games)
-  (All four are needed, in exactly these versions: Phantasy Star (World) (En) (Sega Ages), II (USA, Europe) (Rev A),
-  III (USA, Europe, Korea) (En) and IV (USA).)
+   (All four are needed, in exactly these versions: Phantasy Star (World) (En) (Sega Ages), II (USA, Europe) (Rev A),
+   III (USA, Europe, Korea) (En) and IV (USA).)
 
 ![Choosing a folder or the installer for Ephinea, and files for Phantasy Star I to IV](pictures/extras.png)
 
@@ -45,37 +45,29 @@ Your files are only read, never changed, a new ISO is generated. The patcher doe
 
 ## What PSSP changes
 
-[Always in it](#always-in-it) · [What you can turn off](#what-you-can-turn-off) · [With Ephinea](#with-ephinea) ·
-[With Phantasy Star I to IV](#with-phantasy-star-i-to-iv) · [Co-op version](#co-op-version) · [Bug fixes](#bug-fixes)
+### Base Changes
 
-### Always in it
+**These changes are base part of PSSP and have no toggle**
 
-**Playing alone**
-
-- Hard, Very Hard and Ultimate also open at level 20, 40 and 80. Beating the final boss still works too.
-- Your weapon stays equipped when you die.
+-**Hardcore:** a second, optional, account where characters have only one life.
+- Hard, Very Hard and Ultimate unlock at level 20, 40 and 80 in offline mode now. Beating the final boss still works too.
+- A **shared bank** for all your characters: hold R while you talk to the bank counter.
 - Grinders, materials and slot items stack to 99. Scape Dolls stack to 99 in the bank.
-- A shared bank for all your characters: hold R while you talk to the bank counter.
+- Your weapon stays equipped when you die.
 - Holiday items drop all year, from any enemy or box.
-- **Hardcore:** a second account where a character has one life. No hospital, and a dead character can only be deleted.
-- PSSP's characters are kept apart from those of other versions of PSO.
-
-**On the screen**
-
-- An HP bar for the enemy you target. For De Rol Le and Barba Ray it shows the shell or mask first.
-- Rare items on the floor show as a yellow dot on the radar.
-- In 2-player split-screen, the status windows use the empty space at the top and bottom.
-
-**Shops, weather and techniques**
-
 - Better odds at the tekker, with a specialty for Redria (Handgun) and Yellowboze (Saber). He no longer asks whether to equip an item.
 - The tool shop always sells Antidote and Antiparalysis.
 - Freeze specials and Gibarta work more often in Ultimate, and Gibarta casts as fast as Gizonde.
 - Heavier rain in Forest 2 and at Gal Gryphon, and rain in the Mountain area.
+- An HP bar for enemies.
+- Rare items on the floor show as a yellow dot on the radar.
+- In split-screen, the UI has been adjusted to fit widescreen.
+- PSSP's characters are kept apart from those of other versions of PSO.
 
-### What you can turn off
 
-Everything here is on by default and has its own switch in the patcher:
+### Modular Additions
+
+Everything here is on by default but can be toggled in the patcher:
 
 ![The Advanced tab with its seven switches](pictures/advanced.png)
 
@@ -83,10 +75,10 @@ Everything here is on by default and has its own switch in the patcher:
 
 - XP x5, and x7 in Ultimate.
 - Bigger level-ups: ATP x1.8, MST x1.6, HP and DFP x1.3, EVP x1.2, ATA x1.1. LCK grows with your level too.
-  The stat limits rise with them, so there is as much room for materials as before.
+   The stat limits rise with them, so there is as much room for materials as before.
 - Enemies have less HP (x0.8), hit harder (ATP x1.2) and more often (ATA x1.1), and have less luck. Bosses keep their normal ATP.
 - You run 20% faster, attack and cast 40% faster, and go from walking to running in half the time.
-  Normal enemies are 20% faster too.
+   Normal enemies are 20% faster too.
 - The Photon Blast gauge fills twice as fast.
 
 **Boosted drop rates**
@@ -111,39 +103,39 @@ Everything here is on by default and has its own switch in the patcher:
 
 **Widescreen**
 
-- A real 16:9 picture that shows more at the sides. Nothing is stretched or cut off.
-- Your status, the palette, the radar and the menus sit at the edges of the screen.
+- A real 16:9 render. Nothing is stretched or cut off.
+- UI has be arranged to fit a wider screen.
 
 **Added quests**
 
-- 74 quests that could only be played online, sorted into categories in the guild. Episode 2 gets a guild list for the first time:
+74 quests which normally could only be played online:
+
+  - Gallon's Shop has some new additions, **Ranger Wall** and the other Walls are obtainable and easier to get.
+     Paganini will sell **ES weapons** of all 30 types, and **Decoctions** which undo your Material usage.
   - Maximum Attack 1, 2, 4th Stage and E, and To the Deepest Blue
   - Towards the Future, Respective Tomorrow, The East Tower and The West Tower
   - Endless Nightmare #1 to #4, Mop-up Operation #1 to #4, Sweep-up Operation #1 to #9, Phantasmal World #1 to #4
   - 33 Government quests, the online story, which open one after the other
-  - Gallon's Shop
-- Gallon's Shop trades Photon Drops for Photon Spheres, **ES weapons** of all 30 types with a name you choose, and
-  **Decoctions**, which undo your Power, Mind, Evade, Def and Luck Materials. With 300 shop points you get a wall for your class.
-- Quests with a long opening talk ask whether to skip it.
+  - Quests with a long opening text now offer to skip it.
+
+
+### Optional Episode 4 Content (Requires Blue Burst or Ephinea Installer)
+
+- **78 added items:** 23 weapons, 10 armors, 4 barriers, 23 units, 3 MAGs, 13 MAG cells and 2 tools.
+   EXCALIBUR, KUSANAGI, HEAVEN STRIKER, LAME D'ARGENT, V101 and more, with their effects and set bonuses.
+- **Reworked Section ID themes.** The Rare Drop Table is rearranged so that: Viridia, Skyly and Oran drop what hunters need, Purplenum, Greenill
+   and Redria what rangers need, Pinkal, Bluefull and Whitill what forces need, and Yellowboze a bit of everything.
+- **Sealed items** open by defeating enemies, with a fifth of Blue Burst's numbers: LAME D'ARGENT becomes EXCALIBUR after 2,000.
+- **Every rare MAG** can be reached: nine new cells turn a level 50 MAG into iconic evolutions (Sato, Rati, ect..)
+- **Dr. Montague** stands next to the shops in Episode 1. Donate rare items to him and he'll give you a gift. (For a Photon Sphere he'll even...)
+- **Sonic, Knuckles and Tails costumes**, hidden in holiday items. They change how your character looks.
+- **Tome of Expert Techniques** a item which turns into a random technique disk, level 15 to 30.
+- Rare item chime plays when a rare item drops.
 
 **Survivors of Ragol** (needs Ephinea)
 
 - A quest that starts **Ragol Survivors**, a complete survivor-like with PSO's classes, weapons, enemies and bosses.
 - What you earn in it becomes gifts from Dr. Montague for your PSO character. The quest opens at level 20, or when you have beaten Normal.
-
-### With Ephinea
-
-- **78 added items**, most of them from Blue Burst: 23 weapons, 10 armors, 4 barriers, 23 units, 3 MAGs, 13 MAG cells and 2 tools.
-  EXCALIBUR, KUSANAGI, HEAVEN STRIKER, LAME D'ARGENT, V101 and more, with their effects and set bonuses.
-- **Your Section ID is your theme.** In Very Hard and Ultimate, Viridia, Skyly and Oran drop what hunters need, Purplenum, Greenill
-  and Redria what rangers need, Pinkal, Bluefull and Whitill what forces need, and Yellowboze a bit of everything.
-- **Sealed items** open by defeating enemies, with a fifth of Blue Burst's numbers: LAME D'ARGENT becomes EXCALIBUR after 2,000.
-- **Every rare MAG** can be reached: nine new cells turn a level 50 MAG into one, and they drop on Hard.
-- **Dr. Montague** stands next to the shops in Episode 1. Give him rare items you don't need and he gives you a gift box for each.
-  For a Photon Sphere he adds 10% Hit to a weapon.
-- **Sonic, Knuckles and Tails costumes**, hidden in holiday items. They change how your character looks.
-- The **Tome of Expert Techniques** turns into a technique disk, most of them level 15 to 30.
-- Ephinea's sound plays when a rare item drops.
 
 ### With Phantasy Star I to IV
 
@@ -159,7 +151,7 @@ Up to 4 players can play together, with everything above.
 - Everyone gets their own drops, by their own Section ID, and the full XP for every enemy on their floor.
 - The added quests can be played together. Survivors of Ragol, Tales of Algol and PSO's own offline quests are for one player.
 - The games connect directly to each other, so the people you play with can see your IP address. It doesn't work on every network,
-  mostly not on mobile hotspots.
+   mostly not on mobile hotspots.
 
 ### Bug fixes
 
@@ -170,7 +162,7 @@ Up to 4 players can play together, with everything above.
 - The left stick moves you in every direction, not only in eight.
 - The raindrops can be seen.
 - Playing online no longer puts your things at risk. PSO took your meseta and the items you weren't wearing when the game was closed
-  or crashed, and could reset the character. PSSP always saves everything.
+   or crashed, and could reset the character. PSSP always saves everything.
 
 **In the added quests**
 
@@ -192,41 +184,38 @@ Up to 4 players can play together, with everything above.
 [release page](https://github.com/Teeroy-Jenkins/phantasy-star-singleplayer/releases/latest) as `PSSP-Rare-Drops.html`.
 Download it and open it in your browser. The patcher also saves a list of the added items next to your game.
 
-## Problems
+## Reporting Bugs or Issues with the patcher
 
 Choose "Save the log" in the patcher and add that file to a new
-[issue](https://github.com/Teeroy-Jenkins/phantasy-star-singleplayer/issues). `Guide.txt` in the download has more help,
-also about saves. Back up your saves before you switch versions.
+[issue](https://github.com/Teeroy-Jenkins/phantasy-star-singleplayer/issues). `Guide.txt` in the download has more info.
+Back up your saves before you switching versions of PSSP.
 
 ## Free, and not for sale
 
 PSSP is a free fan-made project.
 
-Tales of Algol uses the emulator NeoGensPlusGX, with three small changes. Its source code is
+The quest "Tales of Algol" uses the emulator NeoGensPlusGX, with three small changes. Its source code is
 `Source-NeoGensPlusGX.zip`, next to the patcher. It's license asks that users keep the two together if you share the patcher elsewhere.
 
 ## Credits
 
 PSSP and Ragol Survivors are made by [Teeroy-Jenkins](https://github.com/Teeroy-Jenkins) with the use of AI tools. Other people also contributed to PSO and it's community and helped this project come together:
 
-**The game**
+**Phantasy Star Single Player**
 
 - **SEGA and Sonic Team** made Phantasy Star Online.
 - **[newserv](https://github.com/fuzziqersoftware/newserv)** by Martin Michelsen (fuzziqersoftware): file formats, item
-  tables, most of the added quest files, and the Xbox versions of the enemy HP bar and rare item radar.
+   tables, most of the added quest files, and the Xbox versions of the enemy HP bar and rare item radar.
 - **[Ephinea](https://ephinea.pioneer2.net)**: Blue Burst's items in English. **Ender** made the Sweep-up Operation quests.
 - **Aleron Ives, Fuzziqer and Ralf**: the Bugfix, Deadzone, Gibarta, Rain, Shop, Ice, Common Bank, Decoction, Enemy HP Bar
-  and Rare Alert patches. The extra palettes are an idea from Ralf's Palette patch.
+   and Rare Alert patches. The extra palettes are an idea from Ralf's Palette patch.
 - **[pso-decomp](https://github.com/zeroz41/pso-decomp)** by zeroz41: a map of the game's code.
 - **The Xbox offline patch** that PSSP's offline accounts are built on. Its maker isn't known yet. If it was you, please open an
   [issue](https://github.com/Teeroy-Jenkins/phantasy-star-singleplayer/issues), so your name can go here.
 
-**Tales of Algol**
+**Quests: Tales of Algol and Survivors of Ragol**
 
 - **XPort and Madmab** for NeoGensPlusGX, and **Charles MacDonald and Eke-Eke** for Genesis Plus GX.
-
-**Survivors of Ragol**
-
 - **[nxdk](https://github.com/XboxDev/nxdk)** by XboxDev and its contributors: the kit it is built with.
 - **[SDL](https://www.libsdl.org)** by Sam Lantinga and its contributors: reads the controllers.
 
