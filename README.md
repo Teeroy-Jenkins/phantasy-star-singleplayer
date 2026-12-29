@@ -34,7 +34,7 @@ Optional for additional content:
 
 ## How to install
 
-1. Download `PSSP-Patcher-1.0.3.zip` and unpack all of it.
+1. Download `PSSP-Patcher-1.0.4.zip` and unpack all of it.
 2. Start `PSSP Patcher.exe`. Windows may warn you, because the program isn't signed: choose "More info", then "Run anyway".
 3. Choose your disc image and a folder, then "Install PSSP". (or optionally look through the advanced tab first)
 
@@ -95,6 +95,7 @@ Your files are only read, never changed, a new ISO is generated. The patcher doe
 **Modern controls**
 
 - The right stick controls the camera
+- Choose how fast it moves under Options > Camera Speed: Slow, Medium, Fast or Very Fast.
 - Lock on by clicking the right stick. Flick it to switch targets.
 - Six more palette slots: hold L, or L and R. Set them in Customize. Photon Blasts are on L and R together.
 - The left stick click puts the camera behind you.
