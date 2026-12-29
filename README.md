@@ -7,7 +7,7 @@ Also included (and modular) are many gameplay improvements and QOL changes. (a f
 The patcher can build PSSP from a copy of **Phantasy Star Online for Xbox** which you will need to source yourself.
 There is also the option to include a bunch of content from Episode 4 including Weapons, Armors and MAGs. (This will require an install of Blue Burst, the Ephinea installer can be used if you don't have/want to install Blue Burst)
 
->AI DISCLAIMER: This patcher and the mod itself were made with help from AI tools. 
+>AI DISCLAIMER: This patcher and the overhaul/mod itself were made with help from AI tools. 
 
 **[Download the patcher](https://github.com/Teeroy-Jenkins/phantasy-star-singleplayer/releases/latest)**
 
