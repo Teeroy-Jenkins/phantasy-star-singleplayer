@@ -5,11 +5,16 @@ PSSP is a complete and modular overhaul of **Phantasy Star Online for Xbox** foc
 Also included(and modular) are many gameplay improvements and QOL changes. (a full list of changes below)
 
 In the ZIP you find the patch executable, it can build PSSP from a copy of **Phantasy Star Online for Xbox** which you will need to source yourself.
-There is also the option to include a bunch of content from Episode 4 including Weapons, Armors and MAGs. (This will require a install of Blueburst, the Ephinea installer can be used if you don't have/want to install Blue Burst)
+There is also the option to include a bunch of content from Episode 4 including Weapons, Armors and MAGs. (This will require a install of Blue Burst, the Ephinea installer can be used if you don't have/want to install Blue Burst)
+
+AI DISCLAIMER: This patcher and the mod itself was made with help from AI tools. 
 
 Click here to download the patcher -> **[Download the patcher](https://github.com/Teeroy-Jenkins/phantasy-star-singleplayer/releases/latest)**
 
 ![The patcher with a PSO disc and both extras added](pictures/install.png)
+
+**A MESSAGE ABOUT SAVE FILES**: Because PSSP adds items and changes how save data is stored, save files from PSSP will only work in PSSP.
+PSSP creates two new profiles "Single Player" and "Hardcore" which will allow you to keep your characters for PSSP separate from other versions of PSO on your xbox.
 
 ## What you need
 
@@ -29,12 +34,12 @@ Optional for additional content (and found automatically when they are in the sa
 
 1. Download `PSSP-Patcher-1.0.2.zip` and unpack all of it.
 2. Start `PSSP Patcher.exe`. Windows may warn you, because the program isn't signed: choose "More info", then "Run anyway".
-3. Choose your disc image and a folder, then "Install PSSP".
+3. Choose your disc image and a folder, then "Install PSSP". (or optionally look through the advanced tab first)
 
 The first install with Survivors of Ragol takes about 15 minutes on a fast PC and an hour or more on a slow one,
-because its art is made on your PC. You can stop and go on later.
+because its art is made on your PC.
 
-Your files are only read, never changed. The patcher does not go online.
+Your files are only read, never changed, a new ISO is generated. The patcher does not go online.
 
 ## What PSSP changes
 
@@ -50,7 +55,7 @@ On by default, and each can be turned off:
 
 ![The Advanced tab with its seven switches](pictures/advanced.png)
 
-**Co-op version:** everything above, plus online play with friends. It is experimental and only works in xemu.
+**(EXPERIMENTAL)Co-op version:** Allows for a server-free online co-op(p2p) experience with room codes. It is experimental and only works in xemu.
 
 **Rare drops:** `Rare drops.html` in the download shows where every rare item drops, by section ID and difficulty.
 It is also on the [release page](https://github.com/Teeroy-Jenkins/phantasy-star-singleplayer/releases/latest) as
@@ -64,14 +69,14 @@ also about saves. Back up your saves before you switch versions.
 
 ## Free, and not for sale
 
-PSSP is free and must stay free: the licence of the emulator in it doesn't allow selling it.
+PSSP is a free fan-made project.
 
 Tales of Algol uses the emulator NeoGensPlusGX, with three small changes. Its source code is
-`Source-NeoGensPlusGX.zip`, next to the patcher. Please keep the two together if you share the patcher elsewhere.
+`Source-NeoGensPlusGX.zip`, next to the patcher. It's license asks that users keep the two together if you share the patcher elsewhere.
 
 ## Credits
 
-PSSP and Ragol Survivors are made by [Teeroy-Jenkins](https://github.com/Teeroy-Jenkins). They stand on other people's work:
+PSSP and Ragol Survivors are made by [Teeroy-Jenkins](https://github.com/Teeroy-Jenkins) with the use of AI tools. Other people also contributed to PSO and it's community and helped this project come together:
 
 **The game**
 
@@ -98,6 +103,5 @@ PSSP and Ragol Survivors are made by [Teeroy-Jenkins](https://github.com/Teeroy-
 
 - **[xemu](https://xemu.app)**, the Xbox emulator PSSP is tested with.
 - **[ntfy](https://ntfy.sh)** by Philipp C. Heckel: the free service the co-op version uses to find rooms.
-- **[Node.js](https://nodejs.org)** runs inside the patcher.
 
 Phantasy Star Online is a property of SEGA. SEGA is not affiliated with this project.
