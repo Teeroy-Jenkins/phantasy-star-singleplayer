@@ -2,25 +2,25 @@
 
 PSSP is a complete and modular overhaul of **Phantasy Star Online for Xbox** focused around making the game more digestible for a single player to play and progress offline.
 
-Also included(and modular) are many gameplay improvements and QOL changes. (a full list of changes below)
+Also included (and modular) are many gameplay improvements and QOL changes. (a full list of changes below)
 
-In the ZIP you find the patch executable, it can build PSSP from a copy of **Phantasy Star Online for Xbox** which you will need to source yourself.
-There is also the option to include a bunch of content from Episode 4 including Weapons, Armors and MAGs. (This will require a install of Blue Burst, the Ephinea installer can be used if you don't have/want to install Blue Burst)
+In the ZIP you will find the patch executable, it can build PSSP from a copy of **Phantasy Star Online for Xbox** which you will need to source yourself.
+There is also the option to include a bunch of content from Episode 4 including Weapons, Armors and MAGs. (This will require an install of Blue Burst, the Ephinea installer can be used if you don't have/want to install Blue Burst)
 
-AI DISCLAIMER: This patcher and the mod itself was made with help from AI tools. 
+AI DISCLAIMER: This patcher and the mod itself were made with help from AI tools. 
 
 Click here to download the patcher -> **[Download the patcher](https://github.com/Teeroy-Jenkins/phantasy-star-singleplayer/releases/latest)**
 
 ![The patcher with a PSO disc and both extras added](pictures/install.png)
 
 **A MESSAGE ABOUT SAVE FILES**: Because PSSP adds items and changes how save data is stored, save files from PSSP will only work in PSSP.
-PSSP creates two new profiles "Single Player" and "Hardcore" which will allow you to keep your characters for PSSP separate from other versions of PSO on your xbox.
+PSSP creates two new profiles "Single Player" and "Hardcore" which will allow you to keep your characters for PSSP separate from other versions of PSO on your Xbox.
 
 ## What you need
 
 - Windows 10 or 11, 64-bit.
 - Up to 6.5 GB of free space for the built ISO with everything enabled.
-- Your own disc image(ISO) of **Phantasy Star Online for Xbox**. (with or without offline patch works)
+- Your own disc image (ISO) of **Phantasy Star Online for Xbox**. (with or without offline patch works)
 - [xemu](https://xemu.app), or an Xbox that runs homebrew.
 
 Optional for additional content (and found automatically when they are in the same folder as the disc image)
@@ -47,9 +47,9 @@ Your files are only read, never changed, a new ISO is generated. The patcher doe
 
 ### Base Changes
 
-**These changes are base part of PSSP and have no toggle**
+**These changes are a base part of PSSP and have no toggle**
 
--**Hardcore:** a second, optional, account where characters have only one life.
+- **Hardcore:** a second, optional, account where characters have only one life.
 - Hard, Very Hard and Ultimate unlock at level 20, 40 and 80 in offline mode now. Beating the final boss still works too.
 - A **shared bank** for all your characters: hold R while you talk to the bank counter.
 - Grinders, materials and slot items stack to 99. Scape Dolls stack to 99 in the bank.
@@ -104,7 +104,7 @@ Everything here is on by default but can be toggled in the patcher:
 **Widescreen**
 
 - A real 16:9 render. Nothing is stretched or cut off.
-- UI has be arranged to fit a wider screen.
+- The UI has been arranged to fit a wider screen.
 
 **Added quests**
 
@@ -126,10 +126,10 @@ Everything here is on by default but can be toggled in the patcher:
 - **Reworked Section ID themes.** The Rare Drop Table is rearranged so that: Viridia, Skyly and Oran drop what hunters need, Purplenum, Greenill
    and Redria what rangers need, Pinkal, Bluefull and Whitill what forces need, and Yellowboze a bit of everything.
 - **Sealed items** open by defeating enemies, with a fifth of Blue Burst's numbers: LAME D'ARGENT becomes EXCALIBUR after 2,000.
-- **Every rare MAG** can be reached: nine new cells turn a level 50 MAG into iconic evolutions (Sato, Rati, ect..)
+- **Every rare MAG** can be reached: nine new cells turn a level 50 MAG into iconic evolutions (Sato, Rati, etc.)
 - **Dr. Montague** stands next to the shops in Episode 1. Donate rare items to him and he'll give you a gift. (For a Photon Sphere he'll even...)
 - **Sonic, Knuckles and Tails costumes**, hidden in holiday items. They change how your character looks.
-- **Tome of Expert Techniques** a item which turns into a random technique disk, level 15 to 30.
+- **Tome of Expert Techniques**, an item which turns into a random technique disk, level 15 to 30.
 - Rare item chime plays when a rare item drops.
 
 **Survivors of Ragol** (needs Ephinea)
@@ -144,7 +144,7 @@ Everything here is on by default but can be toggled in the patcher:
 
 ### Co-op version
 
-**(EXPERIMENTAL) Co-op version:** Allows for a server-free online co-op(p2p) experience with room codes. It is experimental and only works in xemu.
+**(EXPERIMENTAL) Co-op version:** Allows for a server-free online co-op (p2p) experience with room codes. It is experimental and only works in xemu.
 Up to 4 players can play together, with everything above.
 
 - Everyone has a room with a 5-digit code. A friend types your code at the lobby counter. There is no server to set up.
@@ -195,11 +195,11 @@ Back up your saves before switching versions of PSSP.
 PSSP is a free fan-made project.
 
 The quest "Tales of Algol" uses the emulator NeoGensPlusGX, with three small changes. Its source code is
-`Source-NeoGensPlusGX.zip`, next to the patcher. It's license asks that users keep the two together if you share the patcher elsewhere.
+`Source-NeoGensPlusGX.zip`, next to the patcher. Its license asks that users keep the two together if they share the patcher elsewhere.
 
 ## Credits
 
-PSSP and Ragol Survivors are made by [Teeroy-Jenkins](https://github.com/Teeroy-Jenkins) with the use of AI tools. Other people also contributed to PSO and it's community and helped this project come together:
+PSSP and Ragol Survivors are made by [Teeroy-Jenkins](https://github.com/Teeroy-Jenkins) with the use of AI tools. Other people also contributed to PSO and its community and helped this project come together:
 
 **Phantasy Star Single Player**
 
