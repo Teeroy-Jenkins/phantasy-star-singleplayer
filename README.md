@@ -55,7 +55,7 @@ On by default, and each can be turned off:
 
 ![The Advanced tab with its seven switches](pictures/advanced.png)
 
-**(EXPERIMENTAL)Co-op version:** Allows for a server-free online co-op(p2p) experience with room codes. It is experimental and only works in xemu.
+**(EXPERIMENTAL) Co-op version:** Allows for a server-free online co-op(p2p) experience with room codes. It is experimental and only works in xemu.
 
 **Rare drops:** `Rare drops.html` in the download shows where every rare item drops, by section ID and difficulty.
 It is also on the [release page](https://github.com/Teeroy-Jenkins/phantasy-star-singleplayer/releases/latest) as
