@@ -1,9 +1,8 @@
-# Phantasy Star Singleplayer
+# Phantasy Star Single Player (PSSP)
 
-PSSP turns Phantasy Star Online Episode I & II for the original Xbox into a game you can play alone and offline.
-Everything can be earned by your own character: no trading, no second player, no server.
+PSSP is a complete and modular overhaul of Phantasy Star Online for the original xbox focused around making the game more digestible for a single player to play and progress offline. Also included(and modular) are many gameplay improvements and QOL changes.
 
-The **PSSP Patcher** makes it from your own copy of the game. There is no game to download here.
+Included is a patcher that can build PSSP from a copy of PSO you own. There is also the option to include a bunch of content from Episode 4 including Weapons, Armors and Barriers.
 
 **[Download the patcher](https://github.com/Teeroy-Jenkins/phantasy-star-singleplayer/releases/latest)**
 
