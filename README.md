@@ -23,10 +23,10 @@ PSSP creates two new profiles "Single Player" and "Hardcore" which will allow yo
 - Your own disc image (ISO) of **Phantasy Star Online for Xbox**. (with or without offline patch works)
 - [xemu](https://xemu.app), or an Xbox that runs homebrew.
 
-Optional for additional content (and found automatically when they are in the same folder as the disc image)
+Optional for additional content:
 
-- **Ephinea**, the free PC version of PSO. Just the installer is okay too.
-- **Phantasy Star I to IV** for Master System and Genesis. (Adds a quest that lets you play all four games)
+- **Episode 4**, You'll need a install of Ephinea, or just the installer is okay too. (I am not affiliated with Ephinea or it's developers)
+- **Phantasy Star I to IV**, for Master System and Genesis. Adds a quest that lets you play all four games.
    (All four are needed, in exactly these versions: Phantasy Star (World) (En) (Sega Ages), II (USA, Europe) (Rev A),
    III (USA, Europe, Korea) (En) and IV (USA).)
 
@@ -43,19 +43,19 @@ because its art is made on your PC.
 
 Your files are only read, never changed, a new ISO is generated. The patcher does not go online.
 
-## What PSSP changes
+## Full list of changes
 
 ### Base Changes
 
-**These changes are a base part of PSSP and have no toggle**
-
 - **Hardcore:** a second, optional, account where characters have only one life.
-- Hard, Very Hard and Ultimate unlock at level 20, 40 and 80 in offline mode now. Beating the final boss still works too.
-- A **shared bank** for all your characters: hold R while you talk to the bank counter.
+- Hard, Very Hard and Ultimate unlock at level 20, 40 and 80 in offline mode now.
+   Beating the final boss still works to unlock difficulties too.
+- **Shared Bank** a shared bank for all your characters: hold R while you talk to the bank counter.
 - Grinders, materials and slot items stack to 99. Scape Dolls stack to 99 in the bank.
 - Your weapon stays equipped when you die.
 - Holiday items drop all year, from any enemy or box.
-- Better odds at the tekker, with a specialty for Redria (Handgun) and Yellowboze (Saber). He no longer asks whether to equip an item.
+- Better odds at the tekker, with a specialty for Redria (Handgun) and Yellowboze (Saber).
+   He no longer asks whether to equip an item.
 - The tool shop always sells Antidote and Antiparalysis.
 - Freeze specials and Gibarta work more often in Ultimate, and Gibarta casts as fast as Gizonde.
 - Heavier rain in Forest 2 and at Gal Gryphon, and rain in the Mountain area.
@@ -65,15 +65,13 @@ Your files are only read, never changed, a new ISO is generated. The patcher doe
 - PSSP's characters are kept apart from those of other versions of PSO.
 
 
-### Modular Additions
-
-Everything here is on by default but can be toggled in the patcher:
+### Modular Changes
 
 ![The Advanced tab with its seven switches](pictures/advanced.png)
 
 **Single player balance**
 
-- XP x5, and x7 in Ultimate.
+- Increased experience gains: up to x5, and x7 in Ultimate.
 - Bigger level-ups: ATP x1.8, MST x1.6, HP and DFP x1.3, EVP x1.2, ATA x1.1. LCK grows with your level too.
    The stat limits rise with them, so there is as much room for materials as before.
 - Enemies have less HP (x0.8), hit harder (ATP x1.2) and more often (ATA x1.1), and have less luck. Bosses keep their normal ATP.
@@ -83,23 +81,23 @@ Everything here is on by default but can be toggled in the patcher:
 
 **Boosted drop rates**
 
-- Rare items x4, rare enemies x6, Photon Drops x6, meseta x2.
-- Better common weapons: a tier higher, more grinds, more specials, more bonuses, and Hit far more often.
+- Increased Rare Drop Chances: Rare items x4, rare enemies x6, Photon Drops x6, meseta x2.
+- Better common weapons: higher tiers, more grinds, more specials, more bonuses, and have Hit stat more often.
 - Better common armor and barriers, with more slots.
 - The tekker always raises a weapon's bonuses, by 5% or 10%, also on rare weapons.
 
 **Simplified MAG feeding**
 
 - Each item raises one stat: Mates POW, Fluids MIND, Antidote, Antiparalysis and Sol Atomizer DEX, Moon and Star Atomizer DEF.
-- MAGs gain four times as much, and IQ and Synchro always go up.
-- They are hungry again after one minute instead of three and a half.
+- MAGs gain 4x stat XP from feeding and Synchro/IQ gains are always positive.
+- MAGs become hungry again after one minute instead of three and a half.
 
 **Modern controls**
 
-- The right stick turns, raises and lowers the camera, and you run where it points. It no longer swings around when you stand still.
-- Lock on by clicking the right stick. Flick it to switch targets. When the enemy dies, the lock moves to the next one.
-- The left stick click puts the camera behind you.
+- The right stick controls the camera
+- Lock on by clicking the right stick. Flick it to switch targets.
 - Six more palette slots: hold L, or L and R. Set them in Customize. Photon Blasts are on L and R together.
+- The left stick click puts the camera behind you.
 
 **Widescreen**
 
@@ -115,17 +113,17 @@ Everything here is on by default but can be toggled in the patcher:
   - Maximum Attack 1, 2, 4th Stage and E, and To the Deepest Blue
   - Towards the Future, Respective Tomorrow, The East Tower and The West Tower
   - Endless Nightmare #1 to #4, Mop-up Operation #1 to #4, Sweep-up Operation #1 to #9, Phantasmal World #1 to #4
-  - 33 Government quests, the online story, which open one after the other
+  - 33 Government quests, and the online story
   - Quests with a long opening text now offer to skip it.
 
 
-### Optional Episode 4 Content (Requires Blue Burst or Ephinea Installer)
+### Optional: PSO Episode 4 Content (Requires Blue Burst or Ephinea Installer)
 
 - **78 added items:** 23 weapons, 10 armors, 4 barriers, 23 units, 3 MAGs, 13 MAG cells and 2 tools.
    EXCALIBUR, KUSANAGI, HEAVEN STRIKER, LAME D'ARGENT, V101 and more, with their effects and set bonuses.
 - **Reworked Section ID themes.** The Rare Drop Table is rearranged so that: Viridia, Skyly and Oran drop what hunters need, Purplenum, Greenill
    and Redria what rangers need, Pinkal, Bluefull and Whitill what forces need, and Yellowboze a bit of everything.
-- **Sealed items** open by defeating enemies, with a fifth of Blue Burst's numbers: LAME D'ARGENT becomes EXCALIBUR after 2,000.
+- **Sealed items** Adept, LAME D'ARGENT and other sealed items unseal faster.
 - **Every rare MAG** can be reached: nine new cells turn a level 50 MAG into iconic evolutions (Sato, Rati, etc.)
 - **Dr. Montague** stands next to the shops in Episode 1. Donate rare items to him and he'll give you a gift. (For a Photon Sphere he'll even...)
 - **Sonic, Knuckles and Tails costumes**, hidden in holiday items. They change how your character looks.
@@ -137,12 +135,12 @@ Everything here is on by default but can be toggled in the patcher:
 - A quest that starts **Ragol Survivors**, a complete survivor-like with PSO's classes, weapons, enemies and bosses.
 - What you earn in it becomes gifts from Dr. Montague for your PSO character. The quest opens at level 20, or when you have beaten Normal.
 
-### With Phantasy Star I to IV
+### Optional: Phantasy Star I to IV
 
 - **Tales of Algol:** Lutz comes to Pioneer 2 and lets you play all four games, each with its own saves. When you leave a game, PSO starts again.
 - Start all four and he gives you a MAG in one of 18 colors. The quest opens when you have beaten the Dragon.
 
-### Co-op version
+### Co-op
 
 **(EXPERIMENTAL) Co-op version:** Allows for a server-free online co-op (p2p) experience with room codes. It is experimental and only works in xemu.
 Up to 4 players can play together, with everything above.
@@ -153,36 +151,11 @@ Up to 4 players can play together, with everything above.
 - The games connect directly to each other, so the people you play with can see your IP address. It doesn't work on every network,
    mostly not on mobile hotspots.
 
-### Bug fixes
 
-**In PSO**
+### Where does my favorite item drop?!?
 
-- Barriers keep their DFP bonus.
-- Foie, Rafoie, Barta, Gibarta and Megid aim where they should.
-- The left stick moves you in every direction, not only in eight.
-- The raindrops can be seen.
-- Playing online no longer puts your things at risk. PSO took your meseta and the items you weren't wearing when the game was closed
-   or crashed, and could reset the character. PSSP always saves everything.
-
-**In the added quests**
-
-- Quests put your story progress and your warps back as they were when they end.
-- Towards the Future: the portal after Vol Opt leads to the Ruins, and "Level 3 Clear" appears.
-- Maximum Attack 2 no longer crashes offline when it sends its score.
-- Sweep-up Operation #1 no longer freezes, and Government 4-1 and 7-2 give their rewards.
-
-**In co-op**
-
-- All players see the same enemy HP, and hits no longer get lost. Your own HP is always shown to the others.
-- Someone joining no longer mixes up items or wipes what lies on the floor.
-- Rooms reconnect or open again by themselves. When the host leaves, everyone else plays on.
-- Being refused a game takes you back to the lobby instead of locking the game up.
-
-### Where does it drop?
-
-`Rare drops.html` in the download shows where every rare item drops, by Section ID and difficulty. It is also on the
+`Rare drops.html` in the download shows where every rare item drops, filterable by Section ID and difficulty. It is also on the
 [release page](https://github.com/Teeroy-Jenkins/phantasy-star-singleplayer/releases/latest) as `PSSP-Rare-Drops.html`.
-Download it and open it in your browser. The patcher also saves a list of the added items next to your game.
 
 ## Reporting Bugs or Issues with the patcher
 
@@ -199,7 +172,8 @@ The quest "Tales of Algol" uses the emulator NeoGensPlusGX, with three small cha
 
 ## Credits
 
-PSSP and Ragol Survivors are made by [Teeroy-Jenkins](https://github.com/Teeroy-Jenkins) with the use of AI tools. Other people also contributed to PSO and its community and helped this project come together:
+PSSP and Ragol Survivors are made by [Teeroy-Jenkins](https://github.com/Teeroy-Jenkins) with the use of AI tools.
+Other people also contributed to PSO and its community and helped this project come together:
 
 **Phantasy Star Single Player**
 
