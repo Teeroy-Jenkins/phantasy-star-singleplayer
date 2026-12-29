@@ -1,26 +1,29 @@
 # Phantasy Star Single Player (PSSP)
 
-PSSP is a complete and modular overhaul of Phantasy Star Online for the original xbox focused around making the game more digestible for a single player to play and progress offline. Also included(and modular) are many gameplay improvements and QOL changes.
+PSSP is a complete and modular overhaul of **Phantasy Star Online for Xbox** focused around making the game more digestible for a single player to play and progress offline.
 
-Included is a patcher that can build PSSP from a copy of PSO you own. There is also the option to include a bunch of content from Episode 4 including Weapons, Armors and Barriers.
+Also included(and modular) are many gameplay improvements and QOL changes. (a full list of changes below)
 
-**[Download the patcher](https://github.com/Teeroy-Jenkins/phantasy-star-singleplayer/releases/latest)**
+In the ZIP you find the patch executable, it can build PSSP from a copy of **Phantasy Star Online for Xbox** which you will need to source yourself.
+There is also the option to include a bunch of content from Episode 4 including Weapons, Armors and MAGs. (This will require a install of Blueburst, the Ephinea installer can be used if you don't have/want to install Blue Burst)
+
+Click here to download the patcher -> **[Download the patcher](https://github.com/Teeroy-Jenkins/phantasy-star-singleplayer/releases/latest)**
 
 ![The patcher with a PSO disc and both extras added](pictures/install.png)
 
 ## What you need
 
 - Windows 10 or 11, 64-bit.
-- About 6.5 GB of free space for the first install with everything, up to 4.5 GB of it on the Windows drive.
-- Your own disc image of **PSO Episode I & II for Xbox**. The 2002 version and the USA version work.
+- Up to 6.5 GB of free space for the built ISO with everything enabled.
+- Your own disc image(ISO) of **Phantasy Star Online for Xbox**. (with or without offline patch works)
 - [xemu](https://xemu.app), or an Xbox that runs homebrew.
 
-Optional, and found automatically when they are in the same folder as the disc image:
+Optional for additional content (and found automatically when they are in the same folder as the disc image)
 
-- **Ephinea**, the free PC version of PSO. Adds 78 items and their effects, Dr. Montague and Survivors of Ragol.
-- **Phantasy Star I to IV** for Master System and Genesis. Adds Tales of Algol, a quest that lets you play all four games.
-  All four are needed, in exactly these versions: Phantasy Star (World) (En) (Sega Ages), II (USA, Europe) (Rev A),
-  III (USA, Europe, Korea) (En) and IV (USA).
+- **Ephinea**, the free PC version of PSO. Just the installer is okay too.
+- **Phantasy Star I to IV** for Master System and Genesis. (Adds a quest that lets you play all four games)
+  (All four are needed, in exactly these versions: Phantasy Star (World) (En) (Sega Ages), II (USA, Europe) (Rev A),
+  III (USA, Europe, Korea) (En) and IV (USA).)
 
 ## How to install
 
