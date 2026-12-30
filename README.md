@@ -109,8 +109,10 @@ Your files are only read, never changed, a new ISO is generated. The patcher doe
 
 65 quests which normally could only be played online:
 
-  - Gallon's Shop has some new additions, **Ranger Wall** and the other Walls are obtainable and easier to get.
-     Paganini will sell **ES weapons** of all 30 types, and **Decoctions** which undo your Material usage.
+  - Gallon's Shop has some new additions,
+      - **Ranger Wall** and the other Walls are obtainable and easier to get.
+      - **Decoctions** can undo your Material usage, available at Paganini's Exchange.
+      - Paganini will also sell **ES weapons** of all 30 types, for a steep price...
   - Maximum Attack 1, 2, 4th Stage and E, and To the Deepest Blue
   - Towards the Future, Respective Tomorrow, The East Tower and The West Tower
   - Endless Nightmare #1 to #4, Mop-up Operation #1 to #4, Phantasmal World #1 to #4
