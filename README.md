@@ -34,7 +34,7 @@ Optional for additional content:
 
 ## How to install
 
-1. Download `PSSP-Patcher-1.0.4.zip` and unpack all of it.
+1. Download `PSSP-Patcher-1.0.3.zip` and unpack all of it.
 2. Start `PSSP Patcher.exe`. Windows may warn you, because the program isn't signed: choose "More info", then "Run anyway".
 3. Choose your disc image and a folder, then "Install PSSP". (or optionally look through the advanced tab first)
 
