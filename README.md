@@ -185,7 +185,8 @@ Other people also contributed to PSO and its community and helped this project c
 - **Aleron Ives, Fuzziqer and Ralf**: the Bugfix, Deadzone, Gibarta, Rain, Shop, Ice, Common Bank, Decoction, Enemy HP Bar
    and Rare Alert patches. The extra palettes are an idea from Ralf's Palette patch.
 - **[pso-decomp](https://github.com/zeroz41/pso-decomp)** by zeroz41: a map of the game's code.
-- **The Xbox offline patch** that PSSP's offline accounts are built on. Its maker isn't known yet. If it was you, please open an
+- **The Xbox offline patch** that PSSP's offline accounts are built on. I'm not really sure who made the offline patch for xbox.
+   If it was you, please open an
   [issue](https://github.com/Teeroy-Jenkins/phantasy-star-singleplayer/issues), so your name can go here.
 
 **Quests: Tales of Algol and Survivors of Ragol**
