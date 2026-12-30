@@ -34,7 +34,7 @@ Optional for additional content:
 
 ## How to install
 
-1. Download `PSSP-Patcher-1.0.2.zip` and unpack all of it.
+1. Download `PSSP-Patcher-1.0.3.zip` and unpack all of it.
 2. Start `PSSP Patcher.exe`. Windows may warn you, because the program isn't signed: choose "More info", then "Run anyway".
 3. Choose your disc image and a folder, then "Install PSSP". (or optionally look through the advanced tab first)
 
@@ -107,13 +107,13 @@ Your files are only read, never changed, a new ISO is generated. The patcher doe
 
 **Added quests**
 
-74 quests which normally could only be played online:
+65 quests which normally could only be played online:
 
   - Gallon's Shop has some new additions, **Ranger Wall** and the other Walls are obtainable and easier to get.
      Paganini will sell **ES weapons** of all 30 types, and **Decoctions** which undo your Material usage.
   - Maximum Attack 1, 2, 4th Stage and E, and To the Deepest Blue
   - Towards the Future, Respective Tomorrow, The East Tower and The West Tower
-  - Endless Nightmare #1 to #4, Mop-up Operation #1 to #4, Sweep-up Operation #1 to #9, Phantasmal World #1 to #4
+  - Endless Nightmare #1 to #4, Mop-up Operation #1 to #4, Phantasmal World #1 to #4
   - 33 Government quests, and the online story
   - Quests with a long opening text now offer to skip it.
 
@@ -181,7 +181,7 @@ Other people also contributed to PSO and its community and helped this project c
 - **SEGA and Sonic Team** made Phantasy Star Online.
 - **[newserv](https://github.com/fuzziqersoftware/newserv)** by Martin Michelsen (fuzziqersoftware): file formats, item
    tables, most of the added quest files, and the Xbox versions of the enemy HP bar and rare item radar.
-- **[Ephinea](https://ephinea.pioneer2.net)**: Blue Burst's items in English. **Ender** made the Sweep-up Operation quests.
+- **[Ephinea](https://ephinea.pioneer2.net)**: Blue Burst's items in English.
 - **Aleron Ives, Fuzziqer and Ralf**: the Bugfix, Deadzone, Gibarta, Rain, Shop, Ice, Common Bank, Decoction, Enemy HP Bar
    and Rare Alert patches. The extra palettes are an idea from Ralf's Palette patch.
 - **[pso-decomp](https://github.com/zeroz41/pso-decomp)** by zeroz41: a map of the game's code.
