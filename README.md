@@ -1,11 +1,11 @@
 # Phantasy Star Single Player (PSSP)
 
-PSSP is a complete and modular overhaul of **Phantasy Star Online for Xbox** focused around making the game more digestible for a single player to play and progress offline.
+PSSP is a romhack and a collection of community patches with the goal of overhauling **Phantasy Star Online for Xbox** and focused around making the game more digestible for a single player to play and progress offline.
 
-Also included (and modular) are many gameplay improvements and QOL changes. (a full list of changes below)
+Also included (and modular) are many gameplay improvements, and QOL changes. (a full list of changes below)
 
 The patcher can build PSSP from a copy of **Phantasy Star Online for Xbox** which you will need to source yourself.
-There is also the option to include a bunch of content from Episode 4 including Weapons, Armors and MAGs. (This will require an install of Blue Burst, the Ephinea installer can be used if you don't have/want to install Blue Burst)
+There is also the option to include a bunch of content from Episode 4 including Weapons, Armors and MAGs. (This will require an install of Blue Burst, the Ephinea installer can be used if you don't have/want to install Blue Burst) 
 
 >AI DISCLAIMER: This patcher and the overhaul/mod itself were made with help from AI tools. 
 
