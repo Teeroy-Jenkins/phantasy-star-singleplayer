@@ -123,10 +123,10 @@ Your files are only read, never changed, a new ISO is generated. The patcher doe
 - **78 added items:** 23 weapons, 10 armors, 4 barriers, 23 units, 3 MAGs, 13 MAG cells and 2 tools.
    EXCALIBUR, KUSANAGI, HEAVEN STRIKER, LAME D'ARGENT, V101 and more, with their effects and set bonuses.
 - **Reworked Section ID themes.** To make room for all the added items, the Rare Drop Table is rearranged with section ID's getting slightly more focused loot pools(Rare Drop Table included with patcher):
- Hunters: Viridia, Skyly and Oran drop mostly yummy good hunter gear.
- Rangers: Purplenum, Greenill and Redria drops all the good Ranger items.
- Force: Pinkal, Bluefull and Whitill give access to some of the best Force gear.
- Yellowboze has a bit of everything.
+    -Hunters: Viridia, Skyly and Oran drop mostly yummy good hunter gear.
+    -Rangers: Purplenum, Greenill and Redria drops all the good Ranger items.
+    -Force: Pinkal, Bluefull and Whitill give access to some of the best Force gear.
+    -Yellowboze has a bit of everything.
 - **Sealed items** Adept, LAME D'ARGENT and other sealed items unseal faster.
 - **Every rare MAG** can be reached: nine new cells turn a level 50 MAG into iconic evolutions (Sato, Rati, etc.)
 - **Dr. Montague** stands next to the shops in Episode 1. Donate rare items to him and he'll give you a gift. (For a Photon Sphere he'll even...)
