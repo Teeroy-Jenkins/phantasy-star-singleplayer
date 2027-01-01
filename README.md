@@ -76,7 +76,7 @@ Your files are only read, never changed, a new ISO is generated. The patcher doe
    The stat limits rise with them, so there is as much room for materials as before.
 - Enemies have less HP (x0.8), hit harder (ATP x1.2) and more often (ATA x1.1), and have less luck. Bosses keep their normal ATP.
 - You run 20% faster, attack and cast 40% faster, and go from walking to running in half the time.
-   Normal enemies are 20% faster too.
+   But watch out! Enemies are quicker too.
 - The Photon Blast gauge fills twice as fast.
 
 **Boosted drop rates**
