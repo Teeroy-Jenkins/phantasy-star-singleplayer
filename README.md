@@ -82,7 +82,7 @@ Your files are only read, never changed, a new ISO is generated. The patcher doe
 **Boosted drop rates**
 
 - Increased Rare Drop Chances: Rare items x4, rare enemies x6, Photon Drops x6, meseta x2.
-- Better common weapons: higher tiers, more grinds, more specials, more bonuses, and have Hit stat more often.
+- Better common weapons: higher tiers, more grinds, more specials, more bonuses, and they have Hit stat more often.
 - Better common armor and barriers, with more slots.
 - The tekker always raises a weapon's bonuses, by 5% or 10%, also on rare weapons.
 
