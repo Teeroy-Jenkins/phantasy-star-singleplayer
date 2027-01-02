@@ -5,7 +5,7 @@ PSSP is a romhack and a collection of community patches with the goal of overhau
 Also included (and modular) are many gameplay improvements, and QOL changes. (a full list of changes below)
 
 The patcher can build PSSP from a copy of **Phantasy Star Online for Xbox** which you will need to source yourself.
-There is also the option to include a bunch of content from Episode 4 including Weapons, Armors and MAGs. (This will require an install of Blue Burst, the Ephinea installer can be used if you don't have/want to install Blue Burst) 
+There is also the option to include a bunch of content from Episode 4 including Weapons, Armors and MAGs. (This will require an install of Blue Burst, the Ephinea installer or SEGA's setup of Blue Burst 1.25.11 can be used if you don't have/want to install Blue Burst) 
 
 >AI DISCLAIMER: This patcher and the overhaul/mod itself were made with help from AI tools. 
 
@@ -26,15 +26,17 @@ PSSP creates two new profiles "Single Player" and "Hardcore" which will allow yo
 Optional for additional content:
 
 - **Episode 4**, You'll need a install of Ephinea, or just the installer is okay too. (I am not affiliated with Ephinea or it's developers)
+   SEGA's setup of Blue Burst 1.25.11 (Japan) works too, and so does another installed Blue Burst with Episode 4, like Tethealla.
+   Rare drops then play a sound from PSO instead of Ephinea's chime.
 - **Phantasy Star I to IV**, for Master System and Genesis. Adds a quest that lets you play all four games.
    (All four are needed, in exactly these versions: Phantasy Star (World) (En) (Sega Ages), II (USA, Europe) (Rev A),
    III (USA, Europe, Korea) (En) and IV (USA).)
 
-![Choosing a folder or the installer for Ephinea, and files for Phantasy Star I to IV](pictures/extras.png)
+![Choosing a folder or an installer for the Blue Burst files, and files for Phantasy Star I to IV](pictures/extras.png)
 
 ## How to install
 
-1. Download `PSSP-Patcher-1.0.5.zip` and unpack all of it.
+1. Download `PSSP-Patcher-1.1.0.zip` and unpack all of it.
 2. Start `PSSP Patcher.exe`. Windows may warn you, because the program isn't signed: choose "More info", then "Run anyway".
 3. Choose your disc image and a folder, then "Install PSSP". (or optionally look through the advanced tab first)
 
@@ -139,7 +141,7 @@ Your files are only read, never changed, a new ISO is generated. The patcher doe
 - **Tome of Expert Techniques**, an item which turns into a random technique disk, level 15 to 30.
 - Rare item chime plays when a rare item drops.
 
-**Survivors of Ragol** (needs Ephinea)
+**Survivors of Ragol** (needs the Blue Burst files)
 
 - A quest that starts **Ragol Survivors**, a complete survivor-like with PSO's classes, weapons, enemies and bosses.
 - What you earn in it becomes gifts from Dr. Montague for your PSO character. The quest opens at level 20, or when you have beaten Normal.
