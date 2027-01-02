@@ -208,4 +208,3 @@ Other people also contributed to PSO and its community and helped this project c
 - **[ntfy](https://ntfy.sh)** by Philipp C. Heckel: the free service the co-op version uses to find rooms.
 
 Phantasy Star Online is a property of SEGA. SEGA is not affiliated with this project.
-- Main item 2
