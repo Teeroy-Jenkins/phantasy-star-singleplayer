@@ -35,7 +35,7 @@ Optional for additional content:
 
 ## How to install
 
-1. Download `PSSP-Patcher-1.1.0.zip` and unpack all of it.
+1. Download `PSSP-Patcher-1.1.1.zip` and unpack all of it.
 2. Start `PSSP Patcher.exe`. Windows may warn you, because the program isn't signed: choose "More info", then "Run anyway".
 3. Choose your disc image and a folder, then "Install PSSP". (or optionally look through the advanced tab first)
 
@@ -68,7 +68,7 @@ Your files are only read, never changed, a new ISO is generated. The patcher doe
 
 ### Modular Changes
 
-![The Advanced tab with its eight switches](pictures/advanced.png)
+![The Advanced tab with its nine switches](pictures/advanced.png)
 
 **Single player balance**
 
@@ -153,6 +153,7 @@ Your files are only read, never changed, a new ISO is generated. The patcher doe
 ### Co-op
 
 **(EXPERIMENTAL) Co-op version:** Allows for a server-free online co-op (p2p) experience with room codes. It is experimental and only works in xemu.
+It is off by default. Turn it on in the Advanced tab.
 Up to 4 players can play together, with everything above.
 
 - Everyone has a room with a 5-digit code. A friend types your code at the lobby counter. There is no server to set up.
