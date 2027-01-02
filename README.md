@@ -25,9 +25,8 @@ PSSP creates two new profiles "Single Player" and "Hardcore" which will allow yo
 
 Optional for additional content:
 
-- **Episode 4**, You'll need a install of Ephinea, or just the installer is okay too. (I am not affiliated with Ephinea or it's developers)
-   SEGA's setup of Blue Burst 1.25.11 (Japan) works too, and so does another installed Blue Burst with Episode 4, like Tethealla.
-   Rare drops then play a sound from PSO instead of Ephinea's chime.
+- **Episode 4**, You'll need some source of the Episode 4 files, common sources are a install of Ephinea, Tethealla or SEGAs last release of BB(Japan 1.25.11)
+  just the installer is needed, but a previously installed game folder will work too. (I am not affiliated with Ephinea or it's developers)
 - **Phantasy Star I to IV**, for Master System and Genesis. Adds a quest that lets you play all four games.
    (All four are needed, in exactly these versions: Phantasy Star (World) (En) (Sega Ages), II (USA, Europe) (Rev A),
    III (USA, Europe, Korea) (En) and IV (USA).)
@@ -125,7 +124,7 @@ Your files are only read, never changed, a new ISO is generated. The patcher doe
   - Quests with a long opening text now offer to skip it.
 
 
-### Optional: PSO Episode 4 Content (Requires Blue Burst or Ephinea Installer)
+### Optional: PSO Episode 4 Content (Requires Blue Burst files)
 
 - **78 added items:** 23 weapons, 10 armors, 4 barriers, 23 units, 3 MAGs, 13 MAG cells and 2 tools.
    EXCALIBUR, KUSANAGI, HEAVEN STRIKER, LAME D'ARGENT, V101 and more, with their effects and set bonuses.
@@ -191,7 +190,8 @@ Other people also contributed to PSO and its community and helped this project c
 - **SEGA and Sonic Team** made Phantasy Star Online.
 - **[newserv](https://github.com/fuzziqersoftware/newserv)** by Martin Michelsen (fuzziqersoftware): file formats, item
    tables, most of the added quest files, and the Xbox versions of the enemy HP bar and rare item radar.
-- **[Ephinea](https://ephinea.pioneer2.net)**: Blue Burst's items in English.
+- **[Ephinea](https://ephinea.pioneer2.net)**: Community members like Soly and Tofu have added so much to the community, it would be a shame to not mention them.
+   Tools made by Soly/Solybum were used to read files and research.
 - **Aleron Ives, Fuzziqer and Ralf**: the Bugfix, Deadzone, Gibarta, Rain, Shop, Ice, Common Bank, Decoction, Enemy HP Bar
    and Rare Alert patches. The extra palettes are an idea from Ralf's Palette patch.
 - **[pso-decomp](https://github.com/zeroz41/pso-decomp)** by zeroz41: a map of the game's code.
