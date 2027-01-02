@@ -62,12 +62,12 @@ Your files are only read, never changed, a new ISO is generated. The patcher doe
 - An HP bar for enemies.
 - Rare items on the floor show as a yellow dot on the radar.
 - In split-screen, the UI has been adjusted to fit widescreen.
-- PSSP's characters are kept apart from those of other versions of PSO.
+- PSSP's characters are kept apart from those of other versions of PSO. They can't be moved to or from a Memory Unit.
 
 
 ### Modular Changes
 
-![The Advanced tab with its seven switches](pictures/advanced.png)
+![The Advanced tab with its eight switches](pictures/advanced.png)
 
 **Single player balance**
 
@@ -75,9 +75,12 @@ Your files are only read, never changed, a new ISO is generated. The patcher doe
 - Bigger level-ups: ATP x1.8, MST x1.6, HP and DFP x1.3, EVP x1.2, ATA x1.1. LCK grows with your level too.
    The stat limits rise with them, so there is as much room for materials as before.
 - Enemies have less HP (x0.8), hit harder (ATP x1.2) and more often (ATA x1.1), and have less luck. Bosses keep their normal ATP.
+- The Photon Blast gauge fills twice as fast.
+
+**Increased combat speed**
+
 - You run 20% faster, attack and cast 40% faster, and go from walking to running in half the time.
    But watch out! Enemies are quicker too.
-- The Photon Blast gauge fills twice as fast.
 
 **Boosted drop rates**
 
